@@ -1,0 +1,8 @@
+streamlit
+python-dotenv
+requests
+PyPDF2
+python-docx
+pytesseract
+Pillow
+streamlit-lottie
