@@ -1,0 +1,71 @@
+NON-DISCLOSURE AGREEMENT
+
+This Non-Disclosure Agreement ("Agreement") is entered into on September 5, 2025, by and between:
+
+1. ABC Corporation, a Delaware corporation with its principal place of business at 123 Business Street, New York, NY 10001 ("Disclosing Party")
+
+and
+
+2. John Smith, an individual residing at 456 Residential Avenue, Los Angeles, CA 90001 ("Receiving Party")
+
+WHEREAS, the parties desire to explore a potential business relationship; and
+
+WHEREAS, in connection with such potential business relationship, the Disclosing Party may disclose certain confidential and proprietary information to the Receiving Party;
+
+NOW, THEREFORE, in consideration of the mutual covenants contained herein and for other good and valuable consideration, the sufficiency and receipt of which is hereby acknowledged, the parties agree as follows:
+
+1. CONFIDENTIAL INFORMATION. For purposes of this Agreement, "Confidential Information" shall mean any and all technical and non-technical information disclosed by the Disclosing Party to the Receiving Party, either directly or indirectly, in writing, orally, or by inspection of tangible objects, including without limitation, trade secrets, know-how, research, product plans, products, services, customers, customer lists, markets, software, developments, inventions, processes, formulas, technology, designs, drawings, engineering, hardware configuration information, marketing, finances, or other business information, whether or not marked, designated or otherwise identified as "confidential" or "proprietary."
+
+2. EXCLUSIONS. The obligations and restrictions of this Agreement shall not apply to information which:
+
+a) is or becomes generally known to the public other than as a result of disclosure by the Receiving Party;
+
+b) was rightfully in the Receiving Party's possession prior to receipt from the Disclosing Party as evidenced by written records;
+
+c) is rightfully disclosed to the Receiving Party without restriction by a third party who lawfully acquired it and who is not under any obligation of confidentiality with respect thereto;
+
+d) is independently developed by the Receiving Party without use of or reference to the Confidential Information of the Disclosing Party as evidenced by written records; or
+
+e) is disclosed pursuant to order or requirement of law, provided the Receiving Party gives prompt notice to the Disclosing Party of such required disclosure and reasonably cooperates with the Disclosing Party in any effort to prevent or limit such disclosure.
+
+3. OBLIGATIONS OF RECEIVING PARTY. The Receiving Party agrees:
+
+a) to hold the Confidential Information in strict confidence;
+
+b) not to disclose the Confidential Information to any third party without the prior written consent of the Disclosing Party;
+
+c) to use the Confidential Information solely for the purpose of evaluating the potential business relationship between the parties;
+
+d) to limit access to the Confidential Information to its employees, agents, or representatives who have a need to know such information and who are bound by confidentiality obligations at least as restrictive as those contained herein; and
+
+e) to take all reasonable precautions to protect the confidentiality of the Confidential Information, at a minimum the same precautions the Receiving Party takes to protect its own confidential information, but in no event less than reasonable care.
+
+4. TERM. The obligations of the Receiving Party under this Agreement shall remain in effect for a period of three (3) years from the date of disclosure of the Confidential Information.
+
+5. RETURN OF CONFIDENTIAL INFORMATION. Upon the Disclosing Party's request, the Receiving Party shall promptly return or destroy all Confidential Information and all copies thereof in its possession or control.
+
+6. NO LICENSE. Nothing contained herein shall be construed as granting or conferring rights of license or otherwise under any patent, copyright, trademark, trade secret or other intellectual property right of the Disclosing Party.
+
+7. NO WARRANTY. All Confidential Information is provided "as is" without warranty of any kind, either express or implied, including, but not limited to, the implied warranties of merchantability and fitness for a particular purpose.
+
+8. REMEDIES. The Receiving Party acknowledges that unauthorized disclosure or use of the Confidential Information would cause irreparable harm to the Disclosing Party for which monetary damages alone would be inadequate. Accordingly, the Disclosing Party shall be entitled to seek injunctive relief to prevent or limit disclosure or use of the Confidential Information, in addition to all other remedies available at law or equity.
+
+9. GOVERNING LAW. This Agreement shall be governed by and construed in accordance with the laws of the State of Delaware without regard to its conflict of laws principles.
+
+10. ENTIRE AGREEMENT. This Agreement constitutes the entire agreement between the parties with respect to the subject matter hereof and supersedes all prior and contemporaneous understandings and agreements, whether written or oral.
+
+11. AMENDMENT. This Agreement may not be amended except by a writing signed by both parties.
+
+12. SEVERABILITY. If any provision of this Agreement is held to be invalid or unenforceable, the remaining provisions shall remain in full force and effect.
+
+13. WAIVER. The failure of either party to enforce any provision of this Agreement shall not be construed as a waiver or limitation of that party's right to subsequently enforce such provision.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the date first above written.
+
+ABC CORPORATION                              JOHN SMITH
+
+By: _________________________                _________________________
+    Name:                                        Name:
+    Title:                                       Title:
+
+    Date:                                        Date:

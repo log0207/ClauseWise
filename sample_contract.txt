@@ -1,0 +1,80 @@
+SOFTWARE DEVELOPMENT AGREEMENT
+
+This Software Development Agreement ("Agreement") is entered into on September 5, 2025, by and between:
+
+TECH SOLUTIONS INC., a Delaware corporation with its principal place of business at 123 Innovation Drive, San Francisco, CA 94102 ("Client")
+
+and
+
+DEV EXPERTS LLC, a California limited liability company with its principal place of business at 456 Code Street, Los Angeles, CA 90001 ("Developer")
+
+WHEREAS, Client desires to engage Developer to design, develop, and deliver custom software solutions; and
+
+WHEREAS, Developer has the expertise and resources to perform such services;
+
+NOW, THEREFORE, in consideration of the mutual covenants contained herein and for other good and valuable consideration, the sufficiency and receipt of which is hereby acknowledged, the parties agree as follows:
+
+1. SERVICES. Developer agrees to provide software development services for Client's project, including but not limited to requirements analysis, system design, coding, testing, documentation, and deployment of a customer relationship management (CRM) system. The specific deliverables and milestones are set forth in Exhibit A attached hereto and incorporated herein by reference.
+
+2. TERM. This Agreement shall commence on September 5, 2025, and continue until completion of all services, unless earlier terminated in accordance with the provisions of this Agreement. The estimated completion date is March 5, 2026.
+
+3. COMPENSATION. Client shall pay Developer a total fee of $75,000.00 for all services rendered under this Agreement, payable as follows:
+   a) $15,000.00 upon execution of this Agreement;
+   b) $30,000.00 upon completion of system design and architecture;
+   c) $20,000.00 upon completion of development and testing;
+   d) $10,000.00 upon final delivery and acceptance of the software.
+
+4. INTELLECTUAL PROPERTY.
+   a) Work Product: All work product, including but not limited to software code, documentation, designs, specifications, and other materials developed by Developer in the course of performing services under this Agreement ("Work Product"), shall be the sole and exclusive property of Client.
+   b) Assignment: Developer hereby irrevocably assigns to Client all right, title, and interest in and to the Work Product, including all intellectual property rights therein.
+   c) Further Assurances: Developer agrees to execute any documents and take any actions reasonably requested by Client to perfect Client's ownership of the Work Product.
+
+5. CONFIDENTIALITY. Each party agrees to hold in confidence and not to disclose to any third party any proprietary or confidential information of the other party obtained in connection with this Agreement. This obligation shall survive the termination of this Agreement for a period of three (3) years.
+
+6. WARRANTIES. Developer warrants that:
+   a) The services will be performed in a professional and workmanlike manner;
+   b) The Work Product will be original and will not infringe upon any intellectual property rights of any third party;
+   c) The software will perform substantially in accordance with the specifications set forth in Exhibit A for a period of ninety (90) days following final delivery.
+
+7. TERMINATION.
+   a) For Convenience: Client may terminate this Agreement for any reason upon thirty (30) days' written notice to Developer.
+   b) For Cause: Either party may terminate this Agreement immediately upon written notice if the other party materially breaches this Agreement and fails to cure such breach within fifteen (15) days of receiving written notice thereof.
+
+8. LIMITATION OF LIABILITY. IN NO EVENT SHALL EITHER PARTY BE LIABLE FOR ANY INDIRECT, INCIDENTAL, SPECIAL, OR CONSEQUENTIAL DAMAGES ARISING OUT OF THIS AGREEMENT, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGES. DEVELOPER'S TOTAL LIABILITY HEREUNDER SHALL NOT EXCEED THE TOTAL AMOUNT PAID BY CLIENT UNDER THIS AGREEMENT.
+
+9. GOVERNING LAW. This Agreement shall be governed by and construed in accordance with the laws of the State of California without regard to its conflict of laws principles.
+
+10. ENTIRE AGREEMENT. This Agreement constitutes the entire agreement between the parties with respect to the subject matter hereof and supersedes all prior and contemporaneous understandings and agreements, whether written or oral.
+
+IN WITNESS WHEREOF, the parties have executed this Agreement as of the date first above written.
+
+TECH SOLUTIONS INC.                         DEV EXPERTS LLC
+
+By: _________________________              By: _________________________
+    Name: John Anderson                       Name: Sarah Johnson
+    Title: CEO                                Title: Managing Partner
+
+    Date:                                     Date:
+
+EXHIBIT A - PROJECT SPECIFICATIONS
+
+1. SCOPE OF WORK
+The Developer shall create a web-based CRM system with the following features:
+- Customer database management
+- Sales pipeline tracking
+- Email integration
+- Reporting dashboard
+- Mobile-responsive design
+
+2. TECHNOLOGY REQUIREMENTS
+- Backend: Python/Django framework
+- Frontend: React.js
+- Database: PostgreSQL
+- Hosting: AWS infrastructure
+
+3. DELIVERABLES TIMELINE
+- Requirements Document: October 15, 2025
+- System Design: November 30, 2025
+- Development Phase 1: January 31, 2026
+- Development Phase 2: February 28, 2026
+- Testing and Deployment: March 5, 2026
